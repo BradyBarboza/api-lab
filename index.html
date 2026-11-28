@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and search characters using the Rick and Morty API.">
+  <title>Rick and Morty | API Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="eyebrow">Web Technology / API Lab</p>
+      <h1>Meet the multiverse.</h1>
+      <p>Explore characters from Rick and Morty. Search for a favourite or discover someone new.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-section" aria-label="Find characters">
+      <form id="search-form" role="search">
+        <label for="search">Search by character name</label>
+        <div class="search-controls">
+          <input id="search" name="search" type="search" placeholder="Try Rick, Morty or Summer" maxlength="100">
+          <button type="submit">Search</button>
+          <button type="button" id="reset-button" class="secondary">Reset</button>
+        </div>
+      </form>
+      <p id="message" role="status" aria-live="polite" aria-atomic="true"></p>
+      <button type="button" id="retry-button" class="secondary" hidden>Try again</button>
+    </section>
+
+    <section aria-labelledby="results-title">
+      <h2 id="results-title">Character directory</h2>
+      <ul id="character-list" class="character-grid" aria-busy="true"></ul>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Character data and images from the <a href="https://rickandmortyapi.com/">Rick and Morty API</a>.</p>
+    <p>This is a student API demonstration. Results are loaded live and require an internet connection.</p>
+  </footer>
+</body>
+</html>
